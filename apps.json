@@ -46,5 +46,9 @@
   {
     "url": "https://github.com/frappe/raven_integration",
     "branch": "main"
+  },
+  {
+    "url": "https://github.com/dharniraj/brand_shop",
+    "branch": "develop"
   }
 ]
